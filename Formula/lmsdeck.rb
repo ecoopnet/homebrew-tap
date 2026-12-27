@@ -1,36 +1,38 @@
 class Lmsdeck < Formula
   desc "Terminal model manager for LM Studio"
   homepage "https://github.com/ecoopnet/lmsdeck"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/ecoopnet/lmsdeck/releases/download/v0.1.0/lmsdeck-0.1.0-darwin-arm64.tar.gz"
-      sha256 "44fbff151eefc656cbd4e5eae40d2456b978cbd923c4ad456c4ec32e9176b020"
+      url "https://github.com/ecoopnet/lmsdeck/releases/download/v0.2.0/lmsdeck-0.2.0-darwin-arm64.tar.gz"
+      sha256 "830c91691380b07b4c78468df4f36cf6ddaeec3a3f29653ef894be5f1f801f91"
     end
     on_intel do
-      url "https://github.com/ecoopnet/lmsdeck/releases/download/v0.1.0/lmsdeck-0.1.0-darwin-x64.tar.gz"
-      sha256 "405c8f5853a17da565bfa6bb574af2b384bca25ed0c2fc441d1b6bb9a3b1630b"
+      url "https://github.com/ecoopnet/lmsdeck/releases/download/v0.2.0/lmsdeck-0.2.0-darwin-x64.tar.gz"
+      sha256 "d9ec59ef73b7f0fe88b1e5e235a376221d9ca47e9dfcc260ca72604c6f5c9d0f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/ecoopnet/lmsdeck/releases/download/v0.1.0/lmsdeck-0.1.0-linux-arm64.tar.gz"
-      sha256 "a2f63b0657e1de3517dc41a6f985ac1db5124f68468d4a028ba6fa7ab08359f8"
+      url "https://github.com/ecoopnet/lmsdeck/releases/download/v0.2.0/lmsdeck-0.2.0-linux-arm64.tar.gz"
+      sha256 "94b560f4feb2ad308ec93ebfa89ef89d6ad9aa0bb1b29697902c08e77cc2e702"
     end
     on_intel do
-      url "https://github.com/ecoopnet/lmsdeck/releases/download/v0.1.0/lmsdeck-0.1.0-linux-x64.tar.gz"
-      sha256 "871bf0746b95ebc74ec67fd8a6d7528737fd0c15c103ac0c74fca511889b14a2"
+      url "https://github.com/ecoopnet/lmsdeck/releases/download/v0.2.0/lmsdeck-0.2.0-linux-x64.tar.gz"
+      sha256 "77cc542acf1fe2dcdf5d3145418e22d1994db0ee91c9f81e78ac564983383d8c"
     end
   end
 
   def install
     bin.install "lmsdeck"
+    doc.install "THIRD-PARTY-NOTICES.txt"
   end
 
   test do
     assert_match version.to_s, shell_output("#{bin}/lmsdeck --version")
+    assert_path_exists doc/"THIRD-PARTY-NOTICES.txt"
   end
 end
