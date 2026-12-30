@@ -4,7 +4,7 @@
 
 [lmsdeck](https://github.com/ecoopnet/lmsdeck) is a terminal dashboard for LM Studio. This tap provides native binaries for macOS and Linux on ARM64 and x86-64.
 
-![lmsdeck dashboard with a sample catalog and two active models](https://raw.githubusercontent.com/ecoopnet/lmsdeck/v0.2.1/docs/media/lmsdeck-en.png)
+![lmsdeck dashboard with a sample catalog and two active models](https://raw.githubusercontent.com/ecoopnet/lmsdeck/v0.3.0/docs/media/dashboard-en.png)
 
 ```sh
 brew install ecoopnet/tap/lmsdeck
@@ -22,12 +22,12 @@ To upgrade an existing installation, run `brew update` followed by `brew upgrade
 
 lmsdeck follows the terminal locale and falls back to English. Press **?** for shortcuts or **L** to switch languages. Use `lmsdeck --lang ja` for Japanese.
 
-### Keyboard demo
+### Find, remove and restore models
 
-Press **d** on an unloaded model, review its folders and use **Tab** or **← →** to choose a button. **Enter** confirms your selection. **Esc** cancels. In the demo, the model stays in place and **L** switches languages.
+Press **n** to browse GGUF models on Hugging Face. Press **d** to review the selected model and choose whether to unload it. Move it to Trash, then press **z** in the same session to restore its files and optionally reload it. Permanent deletion uses a separate confirmation and cannot be undone. With **--ssh**, update lmsdeck on the model host.
 
-![Selecting a sample model, canceling Move to Trash and switching languages](https://raw.githubusercontent.com/ecoopnet/lmsdeck/v0.2.1/docs/media/lmsdeck-en.gif)
+![Unloading a sample model, moving it to Trash and restoring its settings](https://raw.githubusercontent.com/ecoopnet/lmsdeck/v0.3.0/docs/media/lmsdeck-en.gif)
 
-[Watch the MP4](https://github.com/ecoopnet/lmsdeck/releases/download/v0.2.1/lmsdeck-0.2.1-demo-en.mp4) · [日本語のデモ](https://github.com/ecoopnet/lmsdeck/blob/v0.2.1/README.ja.md#操作デモ)
+[Watch the MP4](https://github.com/ecoopnet/lmsdeck/releases/download/v0.3.0/lmsdeck-0.3.0-demo-en.mp4) · [日本語のデモ](https://github.com/ecoopnet/lmsdeck/blob/v0.3.0/README.ja.md#操作デモ)
 
 [Usage and compatibility](https://github.com/ecoopnet/lmsdeck#choose-a-connection) · [日本語ガイド](https://github.com/ecoopnet/lmsdeck/blob/main/README.ja.md) · [All downloads including Windows](https://github.com/ecoopnet/lmsdeck/releases)
